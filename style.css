@@ -410,6 +410,16 @@ img {
   background: var(--light);
 }
 
+.project-gallery-stack {
+  grid-template-columns: 1fr;
+}
+
+.project-gallery-stack .project-gallery-image {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+}
+
 .project-detail-placeholder {
   min-height: 360px;
   background: var(--light);
